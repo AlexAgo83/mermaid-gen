@@ -55,9 +55,9 @@
     "dompurify": "3.5.1",
     "terser": "5.51.4",
     "workbox-build": {
-      "glob": "14.0.7"
+      "glob": "^15.0.21"
     },
-    "ws": "8.23.1"
+    "ws": "^8.23.1"
   },
   "lint-staged": {
     "*.{ts,tsx}": [
